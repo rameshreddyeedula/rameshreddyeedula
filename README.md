@@ -1,8 +1,8 @@
 # Hi, I'm Ramesh Reddy Eedulakanti 👋
 
-### Full-Stack Developer | Python • React • FastAPI • AI-Powered Applications
+### Aspiring Python Developer | Python • FastAPI • SQL
 
-I’m a 2026 Electronics & Communication Engineering graduate who enjoys building practical web applications and exploring how AI can solve real-world problems. I work across frontend and backend development, REST APIs, databases, and application integration.
+I’m a 2026 Electronics & Communication Engineering graduate who enjoys building practical web applications and exploring how AI can solve real-world problems. I’m focused on strengthening my Python development skills while building projects with FastAPI, SQL, and frontend technologies.
 
 - 🔭 Building full-stack applications with **React, Python, and FastAPI**
 - 🤖 Interested in **AI-powered products, intelligent automation, and problem-solving**
