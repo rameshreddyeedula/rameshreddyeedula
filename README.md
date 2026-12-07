@@ -2,11 +2,11 @@
 
 ### Aspiring Python Developer | Python • React • JavaScript • REST APIs • SQL • HTML • CSS
 
-I’m a 2026 Electronics & Communication Engineering graduate who enjoys building practical web applications and exploring how AI can solve real-world problems. I’m focused on strengthening my Python development skills while building projects with React, JavaScript, REST APIs, and SQL.
+2026 Electronics & Communication Engineering graduate interested in Python development, practical web applications, and AI-powered solutions. Focused on strengthening Python development skills while building projects with React, JavaScript, REST APIs, and SQL.
 
-- 🔭 Building practical applications with **Python, React, and JavaScript**
-- 🤖 Interested in **AI-powered products, intelligent automation, and problem-solving**
-- 🌱 Continuously improving my skills through hands-on projects
+- 🔭 Builds practical applications with **Python, React, and JavaScript**
+- 🤖 Interests include **AI-powered products, intelligent automation, and problem-solving**
+- 🌱 Continuous learning through hands-on projects
 - 📍 Hyderabad, Telangana, India
 
 ## 🚀 Featured Projects
