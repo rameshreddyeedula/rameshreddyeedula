@@ -86,7 +86,7 @@ AVN Institute of Engineering and Technology, Hyderabad · 2026
 
 ## 🔗 Connect With Me
 
-- 🌐 [Portfolio](https://rameshreddyeedula.github.io/ramesh-portfolio/)
+- 🌐 [Portfolio](https://ramesh-reddy-portfolio.vercel.app/)
 - 💼 [LinkedIn](https://linkedin.com/in/ramesh-reddy-eedulakanti-090259294)
 - 💻 [LeetCode](https://leetcode.com/u/eedulakantiramesh/)
 - 🐙 [GitHub](https://github.com/rameshreddyeedula)
