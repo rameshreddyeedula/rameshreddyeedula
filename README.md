@@ -1,12 +1,12 @@
 # Hi, I'm Ramesh Reddy Eedulakanti 👋
 
-### Aspiring Software Engineer | Python • JavaScript • React.js • Frontend Development • REST APIs • SQL • Git • Manual Testing • AI Integration
+### Aspiring Python Developer | Python • FastAPI • REST APIs • SQL • React.js • JavaScript • Frontend Development • Git • AI Integration
 
-2026 Electronics & Communication Engineering graduate interested in software engineering, practical web applications, and AI-powered solutions. Focused on building applications with Python, React, JavaScript, REST APIs, and SQL.
+2026 Electronics & Communication Engineering graduate aspiring to build a career in Python development. Experienced in developing practical web applications and AI-powered projects using Python, FastAPI, REST APIs, SQL, React, and JavaScript.
 
-- 🔭 Builds practical applications with **Python, React, and JavaScript**
-- 🤖 Interests include **AI-powered products, intelligent automation, and problem-solving**
-- 🌱 Continuous learning through hands-on projects
+- 🔭 Builds practical applications using **Python, FastAPI, React, and JavaScript**
+- 🤖 Interested in **AI integration, backend development, and intelligent applications**
+- 🌱 Continuously improving Python programming and software development skills through hands-on projects
 - 📍 Hyderabad, Telangana, India
 
 ## 🚀 Featured Projects
@@ -58,7 +58,7 @@ A final-year project focused on detecting and classifying defects in images usin
 |---|---|
 | Languages | Python, JavaScript, C |
 | Frontend | React, HTML, CSS |
-| Backend | REST APIs, FastAPI |
+| Backend | FastAPI, REST APIs |
 | Databases | SQL, SQLite, PostgreSQL |
 | AI & Data | Google Gemini API, OpenCV, Computer Vision |
 | Tools | Git, GitHub, VS Code, Vite |
