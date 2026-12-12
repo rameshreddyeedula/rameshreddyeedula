@@ -80,11 +80,11 @@ AVN Institute of Engineering and Technology, Hyderabad · 2026
 ## 📜 Certifications & Professional Training
 
 - **NASSCOM — CCBP 4.0 Intensive:** Gold · 97%
+- **Infotact Solutions — Python Development Internship:** 2 months
 - **NPTEL — Cloud Computing:** Silver · 75%
 - **NPTEL — Data Analytics with Python:** Elite · 60%
 - **NPTEL — Machine Learning for Engineering and Science Applications**
 - **TCS iON — Career Edge**
-- **Infotact Solutions — Python Development Internship:** 2 months
 
 ## 🔗 Connect With Me
 
