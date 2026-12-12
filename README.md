@@ -1,6 +1,6 @@
 # Hi, I'm Ramesh Reddy Eedulakanti 👋
 
-### Aspiring Software Engineer | Python, JavaScript, React.js, REST APIs, SQL | Git, Linux & Manual Testing | AI Integration
+### Aspiring Python Developer | Python • React • JavaScript • REST APIs • SQL • HTML • CSS
 
 2026 Electronics & Communication Engineering graduate interested in Python development, practical web applications, and AI-powered solutions. Focused on strengthening Python development skills while building projects with React, JavaScript, REST APIs, and SQL.
 
