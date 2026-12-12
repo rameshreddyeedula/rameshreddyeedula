@@ -1,10 +1,10 @@
 # Hi, I'm Ramesh Reddy Eedulakanti 👋
 
-### Aspiring Python Developer | Python • FastAPI • REST APIs • SQL • React.js • JavaScript • Frontend Development • Git • AI Integration
+### Aspiring Python Developer | Python • REST APIs • SQL • React.js • JavaScript • Frontend Development • Git • AI Integration
 
-2026 Electronics & Communication Engineering graduate aspiring to build a career in Python development. Experienced in developing practical web applications and AI-powered projects using Python, FastAPI, REST APIs, SQL, React, and JavaScript.
+2026 Electronics & Communication Engineering graduate aspiring to build a career in Python development. Experienced in developing practical web applications and AI-powered projects using Python, REST APIs, SQL, React, and JavaScript.
 
-- 🔭 Builds practical applications using **Python, FastAPI, React, and JavaScript**
+- 🔭 Builds practical applications using **Python, React, and JavaScript**
 - 🤖 Interested in **AI integration, backend development, and intelligent applications**
 - 🌱 Continuously improving Python programming and software development skills through hands-on projects
 - 📍 Hyderabad, Telangana, India
@@ -19,7 +19,7 @@ A platform that helps students understand how their skills align with job requir
 - AI-assisted interview preparation and learning guidance
 - Recruiter dashboard for job and applicant management
 
-**Stack:** React, JavaScript, Python, FastAPI, SQLAlchemy, SQLite/PostgreSQL, Google Gemini API, JWT
+**Stack:** React, JavaScript, Python, SQLAlchemy, SQLite/PostgreSQL, Google Gemini API, JWT
 
 [Live Application](https://skill-bridge-rose-chi.vercel.app/) · [API Documentation](https://skillbridge-backend-tdm4.onrender.com/docs)
 
@@ -30,7 +30,7 @@ A full-stack task management application with AI-assisted task analysis and prio
 - Analyze individual tasks and receive suggested next actions
 - Get AI-generated prioritization recommendations for pending tasks
 
-**Stack:** React, JavaScript, Python, FastAPI, SQLAlchemy, SQLite, Google Gemini API
+**Stack:** React, JavaScript, Python, SQLAlchemy, SQLite, Google Gemini API
 
 [Live Application](https://intelli-desk-ai-chi.vercel.app/)
 
@@ -58,7 +58,7 @@ A final-year project focused on detecting and classifying defects in images usin
 |---|---|
 | Languages | Python, JavaScript, C |
 | Frontend | React, HTML, CSS |
-| Backend | FastAPI, REST APIs |
+| Backend | REST APIs |
 | Databases | SQL, SQLite, PostgreSQL |
 | AI & Data | Google Gemini API, OpenCV, Computer Vision |
 | Tools | Git, GitHub, VS Code, Vite |
