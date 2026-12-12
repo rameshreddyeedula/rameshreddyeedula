@@ -21,7 +21,7 @@ A platform that helps students understand how their skills align with job requir
 
 **Stack:** React, JavaScript, Python, FastAPI, SQLAlchemy, SQLite/PostgreSQL, Google Gemini API, JWT
 
-[Live Application](https://skill-bridge-4lfeewej6-skill-bridge-2aca.vercel.app/) · [API Documentation](https://skillbridge-backend-tdm4.onrender.com/docs)
+[Live Application](https://skill-bridge-rose-chi.vercel.app/) · [API Documentation](https://skillbridge-backend-tdm4.onrender.com/docs)
 
 ### 2. [IntelliDesk AI](https://github.com/rameshreddyeedula/IntelliDesk-AI)
 A full-stack task management application with AI-assisted task analysis and prioritization.
@@ -77,12 +77,14 @@ A final-year project focused on detecting and classifying defects in images usin
 **B.Tech — Electronics & Communication Engineering**  
 AVN Institute of Engineering and Technology, Hyderabad · 2026
 
-## 📜 Certifications
+## 📜 Certifications & Professional Training
 
-- NPTEL — Data Analytics with Python
-- NPTEL — Cloud Computing
-- NPTEL — Machine Learning for Engineering and Science Applications
-- TCS iON — Career Edge
+- **NASSCOM — CCBP 4.0 Intensive:** Gold · 97%
+- **NPTEL — Cloud Computing:** Silver · 75%
+- **NPTEL — Data Analytics with Python:** Elite · 60%
+- **NPTEL — Machine Learning for Engineering and Science Applications**
+- **TCS iON — Career Edge**
+- **Infotact Solutions — Python Development Internship:** 2 months
 
 ## 🔗 Connect With Me
 
